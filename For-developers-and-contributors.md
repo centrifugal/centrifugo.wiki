@@ -2,7 +2,7 @@ This doc contains information that can be helpful for developers or contributors
 
 To build Centrifugo you must have Go language installed.
 
-Clone this repo to your `$GOPATH/src/github.com/centrifugal/centrifugo` folder. And then all you need to build it is:
+Clone this repo to your `$GOPATH/src/github.com/centrifugal/centrifugo` folder. And then all you need to build Centrifugo is:
 
 ```
 go build
