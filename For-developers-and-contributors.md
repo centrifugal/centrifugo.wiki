@@ -9,3 +9,5 @@ go build
 ```
 
 – command from `centrifugo` directory. This command will create `centrifugo` binary in the same directory so you can start Centrifugo as described in docs. Centrifugo uses dependency vendoring so you are not required to install any third party package to successfully build it.
+
+We accept pull requests but before starting a hard work consider discussing it in [our Gitter chat](https://gitter.im/centrifugal/centrifugo).
