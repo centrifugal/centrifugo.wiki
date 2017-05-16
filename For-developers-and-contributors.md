@@ -1,6 +1,6 @@
 This doc contains information that can be helpful for developers or contributors that want to hack into server.
 
-To build Centrifugo you should have Go language installed.
+To build Centrifugo you must have Go language installed.
 
 Clone this repo to your `$GOPATH/src/github.com/centrifugal/centrifugo` folder. And then all you need to build it is:
 
