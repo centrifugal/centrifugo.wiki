@@ -1,11 +1,11 @@
-First step to investigate what's going on with your Centrifugo is looking at information provided by `stats` command. There are 2 ways to get this information:
+First step to investigate what's going on with your Centrifugo is looking at information provided by `info` command. There are 2 ways to get this information:
 
-* send `stats` command with HTTP API client
-* send `stats` command from `actions` tab of admin web interface
+* send `info` command with HTTP API client
+* send `info` command from `actions` tab of admin web interface
 
-In general you should periodically ask Centrifugo for `stats` and write results to metric system (ex. Graphite).
+In general you should [configure Centrifugo monitoring](https://centrifugal.github.io/centrifugo/server/monitoring/) to periodically send Centrifugo metrics to external monitoring system.
 
-But sometimes looking at `stats` output is not enough. And in this case you can capture CPU and heap profiles from running Centrifugo.
+But sometimes looking at metrics is not enough. In this case you can additionally capture CPU and heap profiles from running Centrifugo node.
 
 To be able to do this Centrifugo must be run with `debug` configuration option enabled:
 
@@ -13,15 +13,13 @@ To be able to do this Centrifugo must be run with `debug` configuration option e
 centrifugo --config=config.json --debug
 ```
 
-Or just add `"debug": true` to configuration file.
+Or with `"debug": true` in configuration file.
 
-When debug enabled extra HTTP handlers become available on admin port.
+When debug enabled extra HTTP handlers become available on internal port.
 
 Assuming your Centrifugo address is https://centrifugo.example.com then go to https://centrifugo.example.com/debug/pprof/ and you will find debug information.
 
-If you modified admin port when starting Centrifugo you should use that custom port to access debug data.
-
-There is an article 
+If you modified internal address or port when starting Centrifugo you should use that custom address and port to access debug data.
 
 To capture CPU profile:
 
