@@ -24,20 +24,26 @@ If you modified internal address or port when starting Centrifugo you should use
 To capture CPU profile:
 
 ```
-curl https://centrifugo.example.com/debug/pprof/profile > /tmp/cpu.profile
+curl "https://centrifugo.example.com/debug/pprof/profile" > /tmp/cpu.profile
 ```
 
 To capture heap memory profile:
 
 ```
-curl https://centrifugo.example.com/debug/pprof/heap > /tmp/heap.profile
+curl "https://centrifugo.example.com/debug/pprof/heap" > /tmp/heap.profile
 ```
 
-Both profiles can provide some insights to what's going on and why Centrifugo consumes a lot of memory or lot of CPU time.
+To capture goroutine dump:
+
+```
+curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=1" > /tmp/goroutine.txt
+```
+
+All profiles can provide some insights to what's going on and why Centrifugo consumes a lot of memory or lot of CPU time. Goroutine profile can help to find goroutine leaks or deadlocks.
 
 There many articles describing how to work with profiles in Go, some of them:
 
 * [Debugging performance issues in Go programs](https://software.intel.com/en-us/blogs/2014/05/10/debugging-performance-issues-in-go-programs)
 * [A Pattern for Optimizing Go](https://signalfx.com/blog/a-pattern-for-optimizing-go-2/)
 
-But you can just show you profiles to us in [Gitter chat](https://gitter.im/centrifugal/centrifugo) (please put profiles into ZIP archive before uploading).
+But you can just show you profiles to us (please put profiles into ZIP archive before uploading).
