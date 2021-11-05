@@ -39,7 +39,7 @@ To capture goroutine dump:
 curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=1" > /tmp/goroutine1.txt
 ```
 
-And another one:
+And also capture another one (with `?debug=2`):
 
 ```
 curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=2" > /tmp/goroutine2.txt
