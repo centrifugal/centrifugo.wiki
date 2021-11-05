@@ -36,10 +36,16 @@ curl "https://centrifugo.example.com/debug/pprof/heap" > /tmp/heap.profile
 To capture goroutine dump:
 
 ```
-curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=1" > /tmp/goroutine.txt
+curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=1" > /tmp/goroutine1.txt
 ```
 
-All profiles can provide some insights to what's going on and why Centrifugo consumes a lot of memory or lot of CPU time. Goroutine profile can help to find goroutine leaks or deadlocks.
+And another one:
+
+```
+curl "https://centrifugo.example.com/debug/pprof/goroutine?debug=2" > /tmp/goroutine2.txt
+```
+
+All profiles can provide some insights to what's going on and why Centrifugo consumes a lot of memory or lot of CPU time. Goroutine profiles can help to find goroutine leaks or deadlocks.
 
 There many articles describing how to work with profiles in Go, some of them:
 
