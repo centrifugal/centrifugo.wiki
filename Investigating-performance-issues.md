@@ -52,4 +52,4 @@ There many articles describing how to work with profiles in Go, some of them:
 * [Debugging performance issues in Go programs](https://software.intel.com/en-us/blogs/2014/05/10/debugging-performance-issues-in-go-programs)
 * [A Pattern for Optimizing Go](https://signalfx.com/blog/a-pattern-for-optimizing-go-2/)
 
-But you can just show you profiles to us (please put profiles into ZIP archive before uploading).
+But you can just show you profiles to us (please put profiles into ZIP archive before uploading). And also provide a configuration file (with obfuscated secrets).
