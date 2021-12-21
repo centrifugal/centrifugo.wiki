@@ -8,7 +8,9 @@ Clone this repo. And then all you need to build Centrifugo is run:
 go build
 ```
 
-– from root repo directory. This command will create `centrifugo` binary in the same directory – so you can start Centrifugo:
+– from root repo directory.
+
+Successful build will generate `centrifugo` binary in the same directory, so you can start Centrifugo:
 
 ```
 ./centrifugo
