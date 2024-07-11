@@ -3,7 +3,7 @@ First step to investigate what's going on with your Centrifugo is looking at inf
 * send `info` command with HTTP API client
 * send `info` command from `actions` tab of admin web interface
 
-In general you should [configure Centrifugo monitoring](https://centrifugal.github.io/centrifugo/server/monitoring/) to periodically send Centrifugo metrics to external monitoring system.
+In general, you should always [configure Centrifugo monitoring](https://centrifugal.dev/docs/server/observability) to periodically collect Centrifugo metrics, save it to external monitoring system (Prometheus, Graphite) and see the state of system in Grafana. Metrics provide great insights.
 
 But sometimes looking at metrics is not enough. In this case you can additionally capture CPU and heap profiles from running Centrifugo node.
 
