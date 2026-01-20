@@ -7,13 +7,21 @@ In general, you should always [configure Centrifugo monitoring](https://centrifu
 
 But sometimes looking at metrics is not enough. In this case you can additionally capture CPU and heap profiles from running Centrifugo node.
 
-To be able to do this Centrifugo must be run with `debug` configuration option enabled:
+To be able to do this Centrifugo must be run with [debug.enabled](https://centrifugal.dev/docs/server/configuration#debugenabled) configuration option:
 
 ```
-centrifugo --config=config.json --debug
+centrifugo --config=config.json --debug.enabled
 ```
 
-Or with `"debug": true` in configuration file.
+Or with in the configuration file:
+
+```
+{
+  "debug": {
+    "enabled": true
+  }
+}
+```
 
 When debug enabled extra HTTP handlers become available on internal port.
 
